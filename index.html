@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM manipulation</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <h1 id="greetings">Hello User</h1>
+    <button onclick="changeText()">Click Me</button>
+    <h2 id="counter">100</h2>
+    <button onclick="decreaseCount()">decreaseCount</button>
+    <script>
+        function changeText(){
+            let element=document.getElementById("greetings")
+            element.innerHTML="Good Morning"
+        }
+        let count=100
+        function decreaseCount(){
+            count=count-1
+            let counterElement=document.getElementById("counter")
+            counterElement.innerHTML=count
+        }
+    </script>
+    
+</body>
+</html>
